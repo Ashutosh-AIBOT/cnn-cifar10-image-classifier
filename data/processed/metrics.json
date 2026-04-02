@@ -1,0 +1,15 @@
+{
+  "test_accuracy": 0.8362,
+  "per_class_accuracy": {
+    "plane": 0.843,
+    "car": 0.923,
+    "bird": 0.745,
+    "cat": 0.691,
+    "deer": 0.838,
+    "dog": 0.757,
+    "frog": 0.882,
+    "horse": 0.854,
+    "ship": 0.916,
+    "truck": 0.913
+  }
+}
